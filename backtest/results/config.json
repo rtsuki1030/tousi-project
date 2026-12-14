@@ -1,7 +1,7 @@
 {
   "source": "backtest",
-  "generatedAt": "2026-12-07T00:06:02.295Z",
-  "adoptedAt": "2026-12-07T00:06:02.295Z",
+  "generatedAt": "2026-12-14T07:31:55.078Z",
+  "adoptedAt": "2026-12-14T07:31:55.078Z",
   "params": {
     "momentum": {
       "n": 48
@@ -12,11 +12,11 @@
     },
     "rsi": {
       "period": 14,
-      "low": 30,
-      "high": 70
+      "low": 35,
+      "high": 60
     },
     "bollinger": {
-      "period": 48,
+      "period": 20,
       "k": 2
     },
     "breakout": {
@@ -25,9 +25,9 @@
   },
   "ensemble": {
     "entry": 0.35,
-    "exit": 0.05,
+    "exit": -0.15,
     "stopLoss": 0.12,
-    "takeProfit": 0.25,
+    "takeProfit": 0.15,
     "positionFraction": 0.1
   },
   "learning": {
@@ -35,77 +35,74 @@
     "eta": 4
   },
   "priorScores": {
-    "momentum": 0.59714,
-    "maCross": -0.0827039,
-    "rsi": -1.66647,
-    "bollinger": -0.360235,
-    "breakout": 0.722416
+    "momentum": -0.293259,
+    "maCross": -0.59697,
+    "rsi": -0.119776,
+    "bollinger": -0.10019,
+    "breakout": 0.0301241
   },
   "report": {
-    "generatedAt": "2026-12-07T00:06:02.295Z",
+    "generatedAt": "2026-12-14T07:31:55.078Z",
     "adopted": true,
-    "dataFrom": "2026-09-13T02:00:00.000Z",
-    "trainEnd": "2026-11-07T00:00:00.000Z",
-    "dataTo": "2026-12-07T00:00:00.000Z",
+    "dataFrom": "2026-09-20T10:00:00.000Z",
+    "trainEnd": "2026-11-14T08:00:00.000Z",
+    "dataTo": "2026-12-14T07:00:00.000Z",
     "coins": [
-      "PAXG",
-      "PIEVERSE",
-      "KAS",
-      "XAUT",
-      "币安人生",
-      "KCS",
-      "POL",
-      "WLD",
-      "FF",
-      "TIA",
-      "WLFI",
-      "ARB",
-      "VET",
+      "BTT",
+      "HASH",
+      "RAIN",
+      "FIGR_HELOC",
+      "ETC",
+      "NEAR",
+      "UB",
       "BTC",
+      "BTSE",
+      "JST",
       "ETH",
       "BNB",
       "XRP",
       "SOL",
-      "FIGR_HELOC",
       "TRX",
       "HYPE",
       "ZEC",
       "LEO",
       "DOGE",
-      "LINK",
-      "WBT",
       "XMR",
+      "WBT",
+      "LINK",
       "ADA",
       "XLM",
-      "NEAR"
+      "BCH",
+      "LTC",
+      "BTW"
     ],
     "train": {
       "chosen": {
-        "ret": -0.109123,
-        "maxDD": 0.238513,
-        "trades": 1318,
-        "winRate": 0.385432,
-        "objective": -0.228379
+        "ret": 0.122168,
+        "maxDD": 0.152901,
+        "trades": 1107,
+        "winRate": 0.551724,
+        "objective": 0.0457175
       }
     },
     "test": {
       "chosen": {
-        "ret": -0.175462,
-        "maxDD": 0.205269,
+        "ret": -0.122688,
+        "maxDD": 0.189215,
         "trades": 514,
-        "winRate": 0.322835,
-        "objective": -0.278097
+        "winRate": 0.404762,
+        "objective": -0.217295
       },
       "previous": {
-        "ret": -0.296625,
-        "maxDD": 0.310572,
-        "trades": 922,
-        "winRate": 0.324561,
-        "objective": -0.451911
+        "ret": -0.183663,
+        "maxDD": 0.209593,
+        "trades": 716,
+        "winRate": 0.319328,
+        "objective": -0.288459
       },
       "buyHold": {
-        "ret": -0.220285,
-        "maxDD": 0.290881
+        "ret": 0.0149814,
+        "maxDD": 0.158965
       }
     },
     "strategies": [
@@ -114,8 +111,8 @@
         "params": {
           "n": 48
         },
-        "trainRet": -0.166106,
-        "testRet": -0.128118
+        "trainRet": -0.311016,
+        "testRet": -0.090004
       },
       {
         "key": "maCross",
@@ -123,35 +120,35 @@
           "fast": 24,
           "slow": 120
         },
-        "trainRet": -0.087139,
-        "testRet": -0.136715
+        "trainRet": -0.196574,
+        "testRet": -0.133238
       },
       {
         "key": "rsi",
         "params": {
           "period": 14,
-          "low": 30,
-          "high": 70
+          "low": 35,
+          "high": 60
         },
-        "trainRet": 0.0571914,
-        "testRet": -0.224564
+        "trainRet": 0.0963096,
+        "testRet": -0.132507
       },
       {
         "key": "bollinger",
         "params": {
-          "period": 48,
+          "period": 20,
           "k": 2
         },
-        "trainRet": 0.0795382,
-        "testRet": -0.181181
+        "trainRet": 0.0616245,
+        "testRet": -0.070398
       },
       {
         "key": "breakout",
         "params": {
           "n": 72
         },
-        "trainRet": -0.0986233,
-        "testRet": -0.148616
+        "trainRet": -0.237604,
+        "testRet": -0.11903
       }
     ]
   }
